@@ -4,17 +4,24 @@ import time
 import urllib.request
 from datetime import datetime, timezone
 
-# Boutiques Shopify canadiennes utilisées pour bâtir le catalogue maître
+# Boutiques canadiennes à interroger
 SOURCES = [
+    "https://bcfasteners.com",
+    "https://wiselinetools.com",
+    "https://tegstools.com",
+    "https://squareshardware.ca",
+    "https://adamstarpandtool.com",
+    "https://interlinehardware.com",
     "https://www.atlas-machinery.com",
     "https://outilspierreberger.com",
 ]
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) RedVaultCatalogBot/1.0"
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "fr-CA,fr;q=0.9,en-CA;q=0.8,en;q=0.7",
 }
 
-# Extrait le vrai SKU Milwaukee peu importe le préfixe (MIL-, MLW-, MWK-, etc.)
 MILWAUKEE_SKU_REGEX = re.compile(
     r"(?i)(?:[A-Z]{2,5}[-_\s])?(\b\d{4}-\d{2}[A-Z0-9]*\b|\b\d{2}-\d{2}-\d{4}[A-Z0-9]*\b)"
 )
@@ -39,21 +46,31 @@ def detect_platform(title: str, tags: list[str]) -> str:
         return "USB"
     return "Outils à main & Accessoires"
 
-def fetch_source_products(base_url: str, max_pages: int = 20) -> list[dict]:
+def fetch_url_json(url: str) -> dict | None:
+    req = urllib.request.Request(url, headers=HEADERS)
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except Exception as e:
+        print(f"  -> Impossible de lire {url} ({e})")
+        return None
+
+def fetch_source_products(base_url: str, max_pages: int = 15) -> list[dict]:
     found = []
+    # Teste d'abord la collection Milwaukee (beaucoup plus rapide), sinon le catalogue global
+    endpoint_prefix = f"{base_url}/collections/milwaukee/products.json"
+    test_data = fetch_url_json(f"{endpoint_prefix}?limit=10&page=1")
+    if not test_data or not test_data.get("products"):
+        endpoint_prefix = f"{base_url}/products.json"
+
     for page in range(1, max_pages + 1):
-        url = f"{base_url}/products.json?limit=250&page={page}"
-        req = urllib.request.Request(url, headers=HEADERS)
-        try:
-            with urllib.request.urlopen(req, timeout=15) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-        except Exception as e:
-            print(f"Arrêt sur {base_url} page {page} : {e}")
+        data = fetch_url_json(f"{endpoint_prefix}?limit=250&page={page}")
+        if not data:
             break
 
         products = data.get("products", [])
         if not products:
-            break  # Plus de pages disponibles
+            break
 
         for p in products:
             vendor = (p.get("vendor") or "").lower()
@@ -94,8 +111,9 @@ def fetch_source_products(base_url: str, max_pages: int = 20) -> list[dict]:
                 "imageUrl": image_url,
             })
 
-        time.sleep(0.5)  # Pause courtoise entre les pages
+        time.sleep(0.4)
 
+    print(f"OK {base_url} : {len(found)} outils Milwaukee trouvés")
     return found
 
 def main():
@@ -109,7 +127,6 @@ def main():
             if sku not in catalog_by_sku:
                 catalog_by_sku[sku] = item
             else:
-                # Garde le MSRP le plus élevé si le premier était en rabais, et complète l'image si manquante
                 existing = catalog_by_sku[sku]
                 if item["msrpCad"] > existing["msrpCad"]:
                     existing["msrpCad"] = item["msrpCad"]
@@ -127,7 +144,7 @@ def main():
     with open("catalog_ca.json", "w", encoding="utf-8") as f:
         json.dump(output, f, indent=2, ensure_ascii=False)
 
-    print(f"Terminé : {len(catalog_list)} outils Milwaukee enregistrés dans catalog_ca.json")
+    print(f"Terminé : {len(catalog_list)} outils uniques enregistrés dans catalog_ca.json")
 
 if __name__ == "__main__":
     main()
