@@ -1,16 +1,16 @@
-name: Mise à jour hebdomadaire du catalogue (catalog_ca.json)
+name: Mise à jour du catalogue et des prix (Canada)
 
 on:
   schedule:
-    # Chaque dimanche à 3h00 (heure de l'Est / 8h00 UTC)
-    - cron: '0 8 * * 0'
-  workflow_dispatch: # Permet de le lancer manuellement en 1 clic
+    # 3 fois par jour : 7h, 15h et 23h UTC (2h, 10h et 18h heure de l'Est)
+    - cron: '0 7,15,23 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  build-catalog:
+  build-data:
     runs-on: ubuntu-latest
     steps:
       - name: Récupérer le dépôt
@@ -21,13 +21,13 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Générer catalog_ca.json
+      - name: Générer catalog_ca.json et prices_ca.json
         run: python scripts/build_catalog.py
 
-      - name: Sauvegarder catalog_ca.json si modifié
+      - name: Sauvegarder les fichiers si modifiés
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add catalog_ca.json
-          git diff --staged --quiet || git commit -m "Mise à jour automatique du catalogue Milwaukee"
+          git add catalog_ca.json prices_ca.json
+          git diff --staged --quiet || git commit -m "Mise à jour automatique catalogue et prix"
           git push
