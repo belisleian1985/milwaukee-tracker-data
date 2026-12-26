@@ -7,7 +7,7 @@ from datetime import datetime, timezone
 # Boutiques canadiennes à interroger
 SOURCES = [
     "https://bcfasteners.com",
-    "https://wiselinetools.com",
+    "https://wiselinetools.ca",
     "https://tegstools.com",
     "https://squareshardware.ca",
     "https://adamstarpandtool.com",
