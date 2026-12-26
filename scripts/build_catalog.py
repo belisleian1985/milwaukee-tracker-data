@@ -26,17 +26,20 @@ MILWAUKEE_SKU_REGEX = re.compile(
     r"(?i)(?:[A-Z]{2,5}[-_\s])?(\b\d{4}-\d{2}[A-Z0-9]*\b|\b\d{2}-\d{2}-\d{4}[A-Z0-9]*\b)"
 )
 
+# Préfixes 48-/49- à conserver (Batteries, Chargeurs, PACKOUT)
+KEEP_ACCESSORY_PREFIXES = ("48-11-", "48-59-", "48-22-")
+
 def normalize_sku(text: str) -> str | None:
     if not text:
         return None
     match = MILWAUKEE_SKU_REGEX.search(text.upper())
     return match.group(1) if match else None
 
-def detect_platform(title: str, tags: list[str]) -> str:
+def detect_platform(title: str, tags: list[str], sku: str) -> str:
     combined = f"{title} {' '.join(tags)}".upper()
     if "MX FUEL" in combined or "MXF" in combined:
         return "MX FUEL"
-    if "PACKOUT" in combined:
+    if "PACKOUT" in combined or sku.startswith("48-22-"):
         return "PACKOUT"
     if "M18" in combined:
         return "M18"
@@ -44,7 +47,7 @@ def detect_platform(title: str, tags: list[str]) -> str:
         return "M12"
     if "REDLITHIUM USB" in combined or "USB" in combined:
         return "USB"
-    return "Outils à main & Accessoires"
+    return "Outils & Équipement"
 
 def fetch_url_json(url: str) -> dict | None:
     req = urllib.request.Request(url, headers=HEADERS)
@@ -57,7 +60,6 @@ def fetch_url_json(url: str) -> dict | None:
 
 def fetch_source_products(base_url: str, max_pages: int = 15) -> list[dict]:
     found = []
-    # Teste d'abord la collection Milwaukee (beaucoup plus rapide), sinon le catalogue global
     endpoint_prefix = f"{base_url}/collections/milwaukee/products.json"
     test_data = fetch_url_json(f"{endpoint_prefix}?limit=10&page=1")
     if not test_data or not test_data.get("products"):
@@ -87,6 +89,10 @@ def fetch_source_products(base_url: str, max_pages: int = 15) -> list[dict]:
             if not sku:
                 continue
 
+            # Exclut les consommables/accessoires (lames, mèches, EPI, etc.)
+            if sku.startswith(("48-", "49-")) and not sku.startswith(KEEP_ACCESSORY_PREFIXES):
+                continue
+
             try:
                 price = float(v.get("price") or 0)
                 compare_at = float(v.get("compare_at_price") or 0)
@@ -106,14 +112,14 @@ def fetch_source_products(base_url: str, max_pages: int = 15) -> list[dict]:
             found.append({
                 "sku": sku,
                 "name": title.strip(),
-                "platform": detect_platform(title, tags),
+                "platform": detect_platform(title, tags, sku),
                 "msrpCad": round(msrp, 2),
                 "imageUrl": image_url,
             })
 
         time.sleep(0.4)
 
-    print(f"OK {base_url} : {len(found)} outils Milwaukee trouvés")
+    print(f"OK {base_url} : {len(found)} outils Milwaukee retenus")
     return found
 
 def main():
