@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-26T15:50:58.892496+00:00",
-  "totalTools": 1794,
+  "lastUpdated": "2026-12-26T17:42:52.622268+00:00",
+  "totalTools": 1800,
   "tools": [
     {
       "sku": "0820-20",
@@ -286,7 +286,7 @@
       "sku": "2458-20",
       "name": "Milwaukee 2458-20 - M12™ Cordless Lithium-Ion Palm Nailer (Tool Only)",
       "platform": "M12",
-      "msrpCad": 149.0,
+      "msrpCad": 148.5,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-2458-20-beauty-1.jpg?v=1792820781"
     },
     {
@@ -1140,7 +1140,7 @@
       "sku": "3453-21",
       "name": "Milwaukee 3453-21 M12 FUEL Gen III 1/4\" Hex Impact Driver Kit with 2.0Ah Battery",
       "platform": "M12",
-      "msrpCad": 249.0,
+      "msrpCad": 198.5,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/3453-01.jpg?v=1793370795"
     },
     {
@@ -1991,13 +1991,6 @@
       "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/2727-20_4.jpg?v=1784752053"
     },
     {
-      "sku": "2727-20C",
-      "name": "Milwaukee 2727-20C, M18 FUEL Brushless 14\" Chainsaw (Tool Only)",
-      "platform": "M18",
-      "msrpCad": 428.0,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/djvrelbtwkwncwws1oql.jpg?v=1739557397"
-    },
-    {
       "sku": "2727-21HD",
       "name": "Milwaukee 2727-21HD, M18 Fuel 16\" Chainsaw Kit (12 Ah)",
       "platform": "M18",
@@ -2330,7 +2323,7 @@
       "sku": "2821-21F",
       "name": "MILWAUKEE 2821-21F - M18 FUEL™ SAWZALL® Kit w/M18™ REDLITHIUM™ FORGE™ XC6.0 Battery Pack",
       "platform": "M18",
-      "msrpCad": 629.0,
+      "msrpCad": 563.5,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/Untitled-May05_2026at07.40.47-2026-05-27T092955.921_1.jpg?v=1779850243"
     },
     {
@@ -2367,13 +2360,6 @@
       "platform": "M18",
       "msrpCad": 428.0,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/2824-20_102.jpg?v=1784752418"
-    },
-    {
-      "sku": "2826-20C",
-      "name": "Milwaukee 2826-20C, M18 Fuel 12\" Top Handle Chainsaw (Tool Only)",
-      "platform": "M18",
-      "msrpCad": 498.0,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/2826-20C_102.jpg?v=1784752428"
     },
     {
       "sku": "2826-20T",
@@ -2764,7 +2750,7 @@
       "sku": "2880-21F",
       "name": "Milwaukee 2880-21F - M18 FUEL™ 5\" Grinder with REDLITHIUM™ Forge™ XC6.0 Kit",
       "platform": "M18",
-      "msrpCad": 679.0,
+      "msrpCad": 588.5,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-2880-21f-beauty-1.jpg?v=1792781292"
     },
     {
@@ -2981,7 +2967,7 @@
       "sku": "2918-22HD",
       "name": "Milwaukee 2918-22HD - M18 FUEL 1-3/4\" SDS MAX Rotary Hammer Kit with ONE-KEY",
       "platform": "M18",
-      "msrpCad": 1899.0,
+      "msrpCad": 1698.0,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/2918-22HD_Kit_101.jpg?v=1773254748"
     },
     {
@@ -3058,7 +3044,7 @@
       "sku": "2933-20",
       "name": "Milwaukee 2933-20 M18 FORCE LOGIC Single Channel Strut Shear",
       "platform": "M18",
-      "msrpCad": 6106.0,
+      "msrpCad": 5802.5,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-2933-20-kit-1.jpg?v=1792985672"
     },
     {
@@ -3093,7 +3079,7 @@
       "sku": "2938-21",
       "name": "Milwaukee 2938-21 M18 Brushless Refrigerant Recovery Machine Kit",
       "platform": "M18",
-      "msrpCad": 3049.0,
+      "msrpCad": 2649.0,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/2938-21_Kit_101.jpg?v=1772630044"
     },
     {
@@ -3562,14 +3548,14 @@
       "sku": "3676-20",
       "name": "Milwaukee 3676-20 M18 FUEL 4-1/2\" - 6\" Dual-Trigger Braking Grinder with ONE-KEY",
       "platform": "M18",
-      "msrpCad": 606.0,
+      "msrpCad": 587.0,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-3676-20-beauty-1.jpg?v=1792985681"
     },
     {
       "sku": "3692-22CT",
       "name": "MILWAUKEE 3692-22CT M18™ Compact Brushless 2-Tool Combo Kit",
       "platform": "M18",
-      "msrpCad": 348.0,
+      "msrpCad": 338.0,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-3692-22ct-beauty-1.jpg?v=1792993623"
     },
     {
@@ -3800,7 +3786,7 @@
       "sku": "48-11-1865",
       "name": "Milwaukee 48-11-1865, M18 REDLITHIUM High Output Battery (6.0 Ah)",
       "platform": "M18",
-      "msrpCad": 288.0,
+      "msrpCad": 248.0,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/48-11-1865_1_Web.jpg?v=1784756207"
     },
     {
@@ -3891,7 +3877,7 @@
       "sku": "48-59-1861",
       "name": "Milwaukee 48-59-1861 - M18™ Dual Bay Super Charger Starter Kit",
       "platform": "M18",
-      "msrpCad": 599.0,
+      "msrpCad": 573.5,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-59-1861-beauty-1.jpg?v=1792958407"
     },
     {
@@ -3905,7 +3891,7 @@
       "sku": "48-59-1866",
       "name": "MILWAUKEE M18™ Dual Bay Super Charger Starter Kit with 2 XC 6.0 FORGE™ Batteries 48-59-1866",
       "platform": "M18",
-      "msrpCad": 897.0,
+      "msrpCad": 847.5,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/Milwaukee-48-59-1866-M18TM-Dual-Bay-Super-Charger-Starter-Kit-with-2-XC-6.0-FORGETM-Batteries-MILWAUKEE-282678819.jpg?v=1773763956"
     },
     {
@@ -4115,7 +4101,7 @@
       "sku": "2101-22",
       "name": "MILWAUKEE M4™ 1/4\" Hex Screwdriver Kit 2101-22",
       "platform": "Outils & Équipement",
-      "msrpCad": 219.0,
+      "msrpCad": 184.0,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/Milwaukee-2101-22-M4-1-4-in.-Hex-Screwdriver-Kit-MILWAUKEE-45379582.jpg?v=1773764031"
     },
     {
@@ -4318,35 +4304,35 @@
       "sku": "3200-20",
       "name": "Milwaukee 3200-20 - Non-Contact Voltage Detector (50V-1000V)",
       "platform": "Outils & Équipement",
-      "msrpCad": 31.99,
+      "msrpCad": 27.49,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/3200-20_101.jpg?v=1773259014"
     },
     {
       "sku": "3202-20",
       "name": "Milwaukee 3202-20 - Non-Contact Voltage Detector with LED Light",
       "platform": "Outils & Équipement",
-      "msrpCad": 32.99,
+      "msrpCad": 31.49,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-3202-20-beauty-1.jpg?v=1792993415"
     },
     {
       "sku": "3203-20",
       "name": "Milwaukee 3203-20 - Dual Range Non-Contact Voltage Detector with LED",
       "platform": "Outils & Équipement",
-      "msrpCad": 42.0,
+      "msrpCad": 38.5,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/3203-20_101.jpg?v=1773258937"
     },
     {
       "sku": "3208-20",
       "name": "Milwaukee 3208-20 - Dual Range Non-Contact Voltage Detector (12V-1000V AC)",
       "platform": "Outils & Équipement",
-      "msrpCad": 42.0,
+      "msrpCad": 37.49,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/3208-20_101.jpg?v=1773258893"
     },
     {
       "sku": "3210-20",
       "name": "Milwaukee 3210-20 - GFCI Receptacle Tester and Voltage Detector Kit",
       "platform": "Outils & Équipement",
-      "msrpCad": 44.97,
+      "msrpCad": 42.48,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/3210-20_Kit_101.jpg?v=1773258970"
     },
     {
@@ -4409,7 +4395,7 @@
       "sku": "42-04-9107",
       "name": "Milwaukee 42-04-9107 3/8\" Drive Universal Joint",
       "platform": "Outils & Équipement",
-      "msrpCad": 21.99,
+      "msrpCad": 21.74,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-42-04-9107-beauty-1.jpg?v=1792898218"
     },
     {
@@ -4633,7 +4619,7 @@
       "sku": "43-24-0401",
       "name": "Milwaukee 43-24-0401, Exhaust Tube",
       "platform": "Outils & Équipement",
-      "msrpCad": 23.8,
+      "msrpCad": 19.04,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/download_11.jpg?v=1755541576"
     },
     {
@@ -6579,7 +6565,7 @@
       "sku": "45-96-9420",
       "name": "Milwaukee 45-96-9420 5/8\" SAE Combination Wrench",
       "platform": "Outils & Équipement",
-      "msrpCad": 18.99,
+      "msrpCad": 18.74,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-45-96-9420-beauty-1.jpg?v=1792993834"
     },
     {
@@ -6614,7 +6600,7 @@
       "sku": "45-96-9430",
       "name": "Milwaukee 45-96-9430 15/16\" SAE Combination Wrench",
       "platform": "Outils & Équipement",
-      "msrpCad": 31.49,
+      "msrpCad": 31.24,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-45-96-9430-beauty-1.jpg?v=1792993862"
     },
     {
@@ -6964,7 +6950,7 @@
       "sku": "2956-20",
       "name": "MILWAUKEE 2956-20 M18 BLUETOOTH® JOBSITE RADIO + CHARGER",
       "platform": "PACKOUT",
-      "msrpCad": 399.99,
+      "msrpCad": 399.5,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-2956-20-beauty-1.jpg?v=1792806112"
     },
     {
@@ -7027,7 +7013,7 @@
       "sku": "3016-21PS",
       "name": "Milwaukee 3016-21PS - M18 FUEL™ Pole Saw w/ QUIK-LOK™ Kit",
       "platform": "PACKOUT",
-      "msrpCad": 798.0,
+      "msrpCad": 773.0,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-3016-21ps-kit-1.jpg?v=1792820793"
     },
     {
@@ -7043,13 +7029,6 @@
       "platform": "PACKOUT",
       "msrpCad": 598.0,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-3017-21hd-beauty-1.jpg?v=1792805674"
-    },
-    {
-      "sku": "3019-20PS",
-      "name": "MILWAUKEE 3019-20PS - M18™ 4-Gallon Backpack Sprayer w/ SWITCH TANK™ (Tool Only)",
-      "platform": "PACKOUT",
-      "msrpCad": 578.0,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-3019-20ps-kit-1.jpg?v=1792985144"
     },
     {
       "sku": "3019-21PS",
@@ -7209,7 +7188,7 @@
       "sku": "48-22-0156",
       "name": "MILWAUKEE 48-22-0156 15pc MM Combo Wrenches w/Foam",
       "platform": "PACKOUT",
-      "msrpCad": 488.0,
+      "msrpCad": 468.0,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-0156-beauty-1.jpg?v=1792985604"
     },
     {
@@ -7370,7 +7349,7 @@
       "sku": "48-22-1225",
       "name": "MILWAUKEE 25ft Wide Blade Tape Measure 48-22-1225",
       "platform": "PACKOUT",
-      "msrpCad": 32.49,
+      "msrpCad": 31.24,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-1225-beauty-1.jpg?v=1793001442"
     },
     {
@@ -7384,7 +7363,7 @@
       "sku": "48-22-1226",
       "name": "Milwaukee 48-22-1226 8m/26ft Wide Blade Tape Measure",
       "platform": "PACKOUT",
-      "msrpCad": 33.99,
+      "msrpCad": 31.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/Untitled-June22_2026at08.07.43-2026-09-19T092030.919_1.jpg?v=1789784766"
     },
     {
@@ -7489,7 +7468,7 @@
       "sku": "48-22-1516",
       "name": "MILWAUKEE 48-22-1516 - Compact Side Slide Utility Knife",
       "platform": "PACKOUT",
-      "msrpCad": 12.99,
+      "msrpCad": 12.49,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/2064a42b38034c138b746f7271661b65_94521ab8-7e4d-47fc-96ad-f059f9e954cf.webp?v=1773764067"
     },
     {
@@ -7524,7 +7503,7 @@
       "sku": "48-22-1706",
       "name": "MILWAUKEE 6ft/2m Keychain Tape Measure 48-22-1706",
       "platform": "PACKOUT",
-      "msrpCad": 8.99,
+      "msrpCad": 7.74,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/p_1001006594-Copy.jpg?v=1773764058"
     },
     {
@@ -7552,14 +7531,14 @@
       "sku": "48-22-1725",
       "name": "Milwaukee 48-22-1725 25ft Compact Tape Measure with Fractional Scale",
       "platform": "PACKOUT",
-      "msrpCad": 23.99,
+      "msrpCad": 21.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/48-22-1725__71909.1780407192.jpg?v=1789571420"
     },
     {
       "sku": "48-22-1726",
       "name": "Milwaukee 48-22-1726 8m/26ft Compact Tape Measure",
       "platform": "PACKOUT",
-      "msrpCad": 23.99,
+      "msrpCad": 21.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/Untitled-June22_2026at08.07.43-2026-09-19T094640.989.jpg?v=1790041054"
     },
     {
@@ -7692,7 +7671,7 @@
       "sku": "48-22-1962",
       "name": "Milwaukee 48-22-1962 - 25mm Snap-Off Knife Metal Lock",
       "platform": "PACKOUT",
-      "msrpCad": 14.98,
+      "msrpCad": 13.98,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-1962-beauty-1.jpg?v=1792878148"
     },
     {
@@ -7832,7 +7811,7 @@
       "sku": "48-22-2206",
       "name": "Milwaukee 48-22-2206 - 6pc 1000V Insulated Slim Tip Screwdriver Set",
       "platform": "PACKOUT",
-      "msrpCad": 70.49,
+      "msrpCad": 69.74,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-2206-beauty-1.jpg?v=1793014971"
     },
     {
@@ -7881,14 +7860,14 @@
       "sku": "48-22-2217",
       "name": "Milwaukee 48-22-2217 - 8-in-1 1000V Insulated Precision Multi-Bit Screwdriver Set",
       "platform": "PACKOUT",
-      "msrpCad": 43.49,
+      "msrpCad": 41.74,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-2217-beauty-1.jpg?v=1793014998"
     },
     {
       "sku": "48-22-2218",
       "name": "Milwaukee 48-22-2218 - 8-in-1 1000V Insulated Slim Tip Multi-Bit Screwdriver",
       "platform": "PACKOUT",
-      "msrpCad": 74.49,
+      "msrpCad": 71.74,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-2218-beauty-1.jpg?v=1793014987"
     },
     {
@@ -7944,14 +7923,14 @@
       "sku": "48-22-2547",
       "name": "Milwaukee 48-22-2547 - 7pc SAE HollowCore™ Magnetic Nut Driver Set",
       "platform": "PACKOUT",
-      "msrpCad": 85.99,
+      "msrpCad": 83.49,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-2547-beauty-1.jpg?v=1793006048"
     },
     {
       "sku": "48-22-2548",
       "name": "Milwaukee 48-22-2548 - 7pc Metric HollowCore™ Magnetic Nut Driver Set",
       "platform": "PACKOUT",
-      "msrpCad": 85.99,
+      "msrpCad": 83.49,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-2548-beauty-1.jpg?v=1793006038"
     },
     {
@@ -7986,7 +7965,7 @@
       "sku": "48-22-2710",
       "name": "Milwaukee 48-22-2710 - 10pc Screwdriver Kit",
       "platform": "PACKOUT",
-      "msrpCad": 46.49,
+      "msrpCad": 42.74,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-2710-beauty-1.jpg?v=1792964346"
     },
     {
@@ -8077,7 +8056,7 @@
       "sku": "48-22-2904",
       "name": "Milwaukee 48-22-2904 - 27-in-1 Ratcheting Multi-Bit Screwdriver",
       "platform": "PACKOUT",
-      "msrpCad": 41.99,
+      "msrpCad": 40.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-2904-beauty-1.jpg?v=1793006012"
     },
     {
@@ -8091,7 +8070,7 @@
       "sku": "48-22-2912",
       "name": "Milwaukee 48-22-2912 - 27-in-1 Ratcheting Security Multi-Bit Screwdriver",
       "platform": "PACKOUT",
-      "msrpCad": 43.49,
+      "msrpCad": 43.24,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-2912-beauty-1.jpg?v=1793014978"
     },
     {
@@ -8119,7 +8098,7 @@
       "sku": "48-22-2932",
       "name": "Milwaukee 48-22-2932 - 4-in-1 Pocket Precision Multi-Bit Screwdriver",
       "platform": "PACKOUT",
-      "msrpCad": 23.49,
+      "msrpCad": 22.74,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-2932-beauty-1.jpg?v=1793015007"
     },
     {
@@ -8217,7 +8196,7 @@
       "sku": "48-22-3044",
       "name": "Milwaukee 48-22-3044 - 10-24 AWG Compact Comfort Grip Wire Stripper & Cutter",
       "platform": "PACKOUT",
-      "msrpCad": 21.99,
+      "msrpCad": 21.49,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-3044-beauty-1.jpg?v=1792877814"
     },
     {
@@ -8308,7 +8287,7 @@
       "sku": "48-22-3083",
       "name": "Milwaukee 48-22-3083 - Automatic Wire Stripper & Cutter",
       "platform": "PACKOUT",
-      "msrpCad": 40.49,
+      "msrpCad": 40.24,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-3083-beauty-1.jpg?v=1792878171"
     },
     {
@@ -8371,7 +8350,7 @@
       "sku": "48-22-3115",
       "name": "MILWAUKEE 48-22-3115 - INKZALL Double Sided Black Jobsite Marker - Ultra Fine & Fine Point",
       "platform": "PACKOUT",
-      "msrpCad": 5.49,
+      "msrpCad": 5.24,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/48-22-3115_102.jpg?v=1768938542"
     },
     {
@@ -8434,7 +8413,7 @@
       "sku": "48-22-3209",
       "name": "Milwaukee 48-22-3209 Inkzall 12-Piece Fine Point Black Marker Set",
       "platform": "PACKOUT",
-      "msrpCad": 18.98,
+      "msrpCad": 18.23,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/Untitled-June22_2026at08.07.43-2026-09-19T095447.756_1.jpg?v=1789787075"
     },
     {
@@ -8469,7 +8448,7 @@
       "sku": "48-22-3260",
       "name": "Milwaukee 48-22-3260 INKZALL Extra Large Chisel Tip Black Jobsite Marker",
       "platform": "PACKOUT",
-      "msrpCad": 5.98,
+      "msrpCad": 5.49,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/Untitled-June22_2026at08.07.43-2026-09-19T101049.599_1_4bb5de7b-2669-4f13-a88c-bc08c3968f0d.jpg?v=1789787900"
     },
     {
@@ -8497,7 +8476,7 @@
       "sku": "48-22-3301",
       "name": "MILWAUKEE Mechanical Pencil with Lead Pack 48-22-3301",
       "platform": "PACKOUT",
-      "msrpCad": 24.99,
+      "msrpCad": 24.74,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-3301-kit-1.jpg?v=1792835926"
     },
     {
@@ -8511,14 +8490,14 @@
       "sku": "48-22-3302",
       "name": "Milwaukee 48-22-3302 - 10-Piece Mechanical Pencil Graphite Lead Refill Pack",
       "platform": "PACKOUT",
-      "msrpCad": 12.99,
+      "msrpCad": 12.49,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/48-22-3302_PK_101_c27a5d7d-73cc-4701-a541-6c982fed7969.jpg?v=1773259047"
     },
     {
       "sku": "48-22-3303",
       "name": "Milwaukee 48-22-3303 - 10-Piece Colored Mechanical Pencil Lead Refills",
       "platform": "PACKOUT",
-      "msrpCad": 13.99,
+      "msrpCad": 13.49,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/48-22-3303_PK_101_a82e9e8f-d16b-4092-af2f-cd7c2ad5231d.jpg?v=1773259058"
     },
     {
@@ -8623,7 +8602,7 @@
       "sku": "48-22-3520",
       "name": "Milwaukee 48-22-3520 - 18 in. Locking Clamp With Swivel Jaws",
       "platform": "PACKOUT",
-      "msrpCad": 44.99,
+      "msrpCad": 44.49,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-3520-beauty-1.jpg?v=1792964963"
     },
     {
@@ -8637,21 +8616,21 @@
       "sku": "48-22-3522",
       "name": "Milwaukee 48-22-3522 - 6 Inch TORQUE LOCK™ Locking C-Clamp With Swivel Jaws",
       "platform": "PACKOUT",
-      "msrpCad": 20.49,
+      "msrpCad": 20.24,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-3522-beauty-1.jpg?v=1792971858"
     },
     {
       "sku": "48-22-3523",
       "name": "Milwaukee 48-22-3523 - 9 in. Locking Clamp With Swivel Jaws",
       "platform": "PACKOUT",
-      "msrpCad": 24.49,
+      "msrpCad": 22.1,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-3523-beauty-1.jpg?v=1792964947"
     },
     {
       "sku": "48-22-3529",
       "name": "Milwaukee 48-22-3529 - 18 in. Locking Clamp With Deep Jaws",
       "platform": "PACKOUT",
-      "msrpCad": 48.49,
+      "msrpCad": 43.08,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-3529-beauty-1.jpg?v=1792964396"
     },
     {
@@ -8672,14 +8651,14 @@
       "sku": "48-22-3532",
       "name": "Milwaukee 48-22-3532 - 6  in. TORQUE LOCK™ Locking C-Clamp With Regular Jaws",
       "platform": "PACKOUT",
-      "msrpCad": 19.99,
+      "msrpCad": 19.49,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-3532-beauty-1.jpg?v=1792971708"
     },
     {
       "sku": "48-22-3533",
       "name": "Milwaukee 48-22-3533 - 9 in. Locking Clamp With Deep Jaws",
       "platform": "PACKOUT",
-      "msrpCad": 24.99,
+      "msrpCad": 24.74,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-3533-beauty-1.jpg?v=1792949780"
     },
     {
@@ -8749,7 +8728,7 @@
       "sku": "48-22-3695",
       "name": "Milwaukee 48-22-3695 - 5Pc TORQUE LOCK™ Locking Pliers Kit",
       "platform": "PACKOUT",
-      "msrpCad": 87.99,
+      "msrpCad": 86.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-3695-beauty-1.jpg?v=1792864635"
     },
     {
@@ -8903,7 +8882,7 @@
       "sku": "48-22-4014",
       "name": "Milwaukee 48-22-4014 14\" Bolt Cutter",
       "platform": "PACKOUT",
-      "msrpCad": 42.72,
+      "msrpCad": 42.61,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-4014-beauty-1.jpg?v=1792993950"
     },
     {
@@ -8917,28 +8896,28 @@
       "sku": "48-22-4018",
       "name": "Milwaukee 48-22-4018 - 18 in. Bolt Cutter",
       "platform": "PACKOUT",
-      "msrpCad": 69.55,
+      "msrpCad": 69.27,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-4018-beauty-1.jpg?v=1792964865"
     },
     {
       "sku": "48-22-4024",
       "name": "Milwaukee 48-22-4024 - 24 in. Bolt Cutter",
       "platform": "PACKOUT",
-      "msrpCad": 77.88,
+      "msrpCad": 77.69,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-4024-beauty-1.jpg?v=1792964493"
     },
     {
       "sku": "48-22-4031",
       "name": "Milwaukee 48-22-4031 - 30 in. Bolt Cutter",
       "platform": "PACKOUT",
-      "msrpCad": 129.99,
+      "msrpCad": 129.5,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-4031-beauty-1.jpg?v=1792971940"
     },
     {
       "sku": "48-22-4045",
       "name": "Milwaukee 48-22-4045 - Electrician Snips",
       "platform": "PACKOUT",
-      "msrpCad": 35.99,
+      "msrpCad": 33.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-4045-beauty-1.jpg?v=1792878222"
     },
     {
@@ -9134,7 +9113,7 @@
       "sku": "48-22-4215",
       "name": "Milwaukee 48-22-4215 2-3/8\" Ratcheting Pipe Cutter",
       "platform": "PACKOUT",
-      "msrpCad": 137.4,
+      "msrpCad": 136.2,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-4215-beauty-1.jpg?v=1792993957"
     },
     {
@@ -9197,7 +9176,7 @@
       "sku": "48-22-4255",
       "name": "Milwaukee 48-22-4255 Reaming Pen",
       "platform": "PACKOUT",
-      "msrpCad": 13.99,
+      "msrpCad": 13.49,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-4255-beauty-1.jpg?v=1792877960"
     },
     {
@@ -9239,7 +9218,7 @@
       "sku": "48-22-4262",
       "name": "Milwaukee 48-22-4262 - 1 in. Close Quarters Tubing Cutter",
       "platform": "PACKOUT",
-      "msrpCad": 29.99,
+      "msrpCad": 26.72,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-4262-beauty-1.jpg?v=1792958426"
     },
     {
@@ -9267,7 +9246,7 @@
       "sku": "48-22-4542",
       "name": "MILWAUKEE 48-22-4542 - Left Cutting Offset Aviation Snips",
       "platform": "PACKOUT",
-      "msrpCad": 27.99,
+      "msrpCad": 26.49,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-4542-beauty-1.jpg?v=1792864373"
     },
     {
@@ -9281,7 +9260,7 @@
       "sku": "48-22-4552",
       "name": "MILWAUKEE 48-22-4552 - Right Cutting Offset Aviation Snips",
       "platform": "PACKOUT",
-      "msrpCad": 27.99,
+      "msrpCad": 26.49,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-4552-beauty-1.jpg?v=1792985368"
     },
     {
@@ -9302,7 +9281,7 @@
       "sku": "48-22-4562",
       "name": "MILWAUKEE 48-22-4562 - Straight Cutting Offset Aviation Snips",
       "platform": "PACKOUT",
-      "msrpCad": 27.99,
+      "msrpCad": 26.49,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-4562-beauty-1.jpg?v=1792891036"
     },
     {
@@ -9323,7 +9302,7 @@
       "sku": "48-22-4568",
       "name": "MILWAUKEE 48-22-4568 - Left Offset Long Cut Aviation Snips",
       "platform": "PACKOUT",
-      "msrpCad": 32.99,
+      "msrpCad": 32.74,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-4568-beauty-1.jpg?v=1792985577"
     },
     {
@@ -9484,7 +9463,7 @@
       "sku": "48-22-5760",
       "name": "Milwaukee 48-22-5760 - 25' Hand Auger",
       "platform": "PACKOUT",
-      "msrpCad": 66.99,
+      "msrpCad": 60.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-5760-beauty-1.jpg?v=1792985000"
     },
     {
@@ -9498,7 +9477,7 @@
       "sku": "48-22-6100",
       "name": "Milwaukee 48-22-6100 - 9 in. High Leverage Lineman's Pliers w/ Crimper",
       "platform": "PACKOUT",
-      "msrpCad": 35.99,
+      "msrpCad": 32.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-6100-beauty-1.jpg?v=1792964564"
     },
     {
@@ -9519,14 +9498,14 @@
       "sku": "48-22-6103",
       "name": "Milwaukee 48-22-6103 - Crimping Pliers",
       "platform": "PACKOUT",
-      "msrpCad": 36.86,
+      "msrpCad": 36.42,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-6103-beauty-1.jpg?v=1792891005"
     },
     {
       "sku": "48-22-6104",
       "name": "Milwaukee 48-22-6104 - Cable Cutting Pliers",
       "platform": "PACKOUT",
-      "msrpCad": 35.99,
+      "msrpCad": 34.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-6104-beauty-1.jpg?v=1792890878"
     },
     {
@@ -9596,14 +9575,14 @@
       "sku": "48-22-6212",
       "name": "Milwaukee 48-22-6212 - 12 in. Hex-Jaw Pliers",
       "platform": "PACKOUT",
-      "msrpCad": 33.49,
+      "msrpCad": 31.74,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-6212-beauty-1.jpg?v=1792890884"
     },
     {
       "sku": "48-22-6240",
       "name": "Milwaukee 48-22-6240 8-Inch Slip Joint Pliers",
       "platform": "PACKOUT",
-      "msrpCad": 30.49,
+      "msrpCad": 30.24,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/48-22-6240_101.jpg?v=1773764071"
     },
     {
@@ -9617,35 +9596,35 @@
       "sku": "48-22-6310",
       "name": "Milwaukee 48-22-6310 - 10 in. Straight-Jaw Pliers",
       "platform": "PACKOUT",
-      "msrpCad": 24.99,
+      "msrpCad": 23.24,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-6310-beauty-1.jpg?v=1792877871"
     },
     {
       "sku": "48-22-6312",
       "name": "Milwaukee 48-22-6312 - 12 in. Straight-Jaw Pliers",
       "platform": "PACKOUT",
-      "msrpCad": 25.99,
+      "msrpCad": 25.24,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-6312-beauty-1.jpg?v=1792965012"
     },
     {
       "sku": "48-22-6316",
       "name": "Milwaukee 48-22-6316 - 16 in. Straight-Jaw Pliers",
       "platform": "PACKOUT",
-      "msrpCad": 56.99,
+      "msrpCad": 56.49,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-6316-beauty-1.jpg?v=1792958513"
     },
     {
       "sku": "48-22-6320",
       "name": "Milwaukee 48-22-6320 - 20 in. Straight-Jaw Pliers",
       "platform": "PACKOUT",
-      "msrpCad": 79.99,
+      "msrpCad": 78.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-6320-beauty-1.jpg?v=1792964953"
     },
     {
       "sku": "48-22-6321",
       "name": "Milwaukee 48-22-6321 - PVC/Oil Filter Pliers",
       "platform": "PACKOUT",
-      "msrpCad": 27.99,
+      "msrpCad": 27.74,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-6321-beauty-1.jpg?v=1793006022"
     },
     {
@@ -9659,28 +9638,28 @@
       "sku": "48-22-6331",
       "name": "Milwaukee 48-22-6331 - 3-Piece Pliers Kit",
       "platform": "PACKOUT",
-      "msrpCad": 61.49,
+      "msrpCad": 55.74,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/902d46749bee4bee863a8a163af54ae5.webp?v=1792073777"
     },
     {
       "sku": "48-22-6407",
       "name": "Milwaukee 48-22-6407 - 7 in. Nipping Pliers",
       "platform": "PACKOUT",
-      "msrpCad": 31.99,
+      "msrpCad": 30.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-6407-beauty-1.jpg?v=1792891096"
     },
     {
       "sku": "48-22-6410",
       "name": "Milwaukee 48-22-6410 - Fencing Pliers",
       "platform": "PACKOUT",
-      "msrpCad": 37.49,
+      "msrpCad": 37.24,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-6410-beauty-1.jpg?v=1792964848"
     },
     {
       "sku": "48-22-6501",
       "name": "Milwaukee 48-22-6501 - Long Nose-Dipped",
       "platform": "PACKOUT",
-      "msrpCad": 26.49,
+      "msrpCad": 26.24,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-6501-beauty-1.jpg?v=1792971765"
     },
     {
@@ -9764,7 +9743,7 @@
       "sku": "48-22-6539",
       "name": "Milwaukee 48-22-6539 - 9PC Snap Ring Pliers Set",
       "platform": "PACKOUT",
-      "msrpCad": 249.99,
+      "msrpCad": 249.5,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-6539-beauty-1.jpg?v=1793001449"
     },
     {
@@ -9862,7 +9841,7 @@
       "sku": "48-22-6906",
       "name": "MILWAUKEE 5\" Pliers Wrench W/ Belt Clip 48-22-6906",
       "platform": "PACKOUT",
-      "msrpCad": 46.99,
+      "msrpCad": 46.49,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/48-22-6906_101.jpg?v=1773258915"
     },
     {
@@ -9876,14 +9855,14 @@
       "sku": "48-22-6910",
       "name": "MILWAUKEE 48-22-6910 - 10-inch Pliers Wrench",
       "platform": "PACKOUT",
-      "msrpCad": 59.99,
+      "msrpCad": 59.24,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/48-22-6910_101.jpg?v=1773764071"
     },
     {
       "sku": "48-22-6912",
       "name": "Milwaukee 48-22-6912 12\" Pliers Wrench",
       "platform": "PACKOUT",
-      "msrpCad": 77.99,
+      "msrpCad": 74.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/48-22-6910_101_7dda97bb-6175-42fa-9554-0b26d327b46a.jpg?v=1784721081"
     },
     {
@@ -9981,7 +9960,7 @@
       "sku": "48-22-7212",
       "name": "Milwaukee 48-22-7212 12” Aluminum Pipe Wrench",
       "platform": "PACKOUT",
-      "msrpCad": 67.99,
+      "msrpCad": 63.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-7212-beauty-1.jpg?v=1792993964"
     },
     {
@@ -10567,10 +10546,10 @@
     },
     {
       "sku": "48-22-8371R",
-      "name": "Milwaukee 48-22-8371R, PACKOUT™ 25oz Bottle with Chug Lid (Red)",
+      "name": "Milwaukee 48-22-8371 - PACKOUT™ 25oz Bottle with Chug Lid",
       "platform": "PACKOUT",
       "msrpCad": 28.98,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/48-22-8371R_101.jpg?v=1784759447"
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-8371b-beauty-1.jpg?v=1792805363"
     },
     {
       "sku": "48-22-8372B",
@@ -10821,14 +10800,14 @@
       "sku": "48-22-8437",
       "name": "Milwaukee 48-22-8437 PACKOUT™ Compact Crate",
       "platform": "PACKOUT",
-      "msrpCad": 54.99,
+      "msrpCad": 54.98,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/48-22-8437_101.jpg?v=1779454528"
     },
     {
       "sku": "48-22-8438",
       "name": "MILWAUKEE PACKOUT™ Low-Profile Crate 48-22-8438",
       "platform": "PACKOUT",
-      "msrpCad": 59.99,
+      "msrpCad": 59.98,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/48-22-8438_101.jpg?v=1779454532"
     },
     {
@@ -11108,7 +11087,7 @@
       "sku": "48-22-8810",
       "name": "Milwaukee 48-22-8810 - 10 Lb. Locking Tool Lanyard",
       "platform": "PACKOUT",
-      "msrpCad": 25.99,
+      "msrpCad": 25.94,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-8810-beauty-1.jpg?v=1792972224"
     },
     {
@@ -11199,11 +11178,46 @@
       "sku": "48-22-8911",
       "name": "Milwaukee Cut Level 1 Insulated Gloves",
       "platform": "PACKOUT",
-      "msrpCad": 10.99,
+      "msrpCad": 11.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/b03233ea52a44c7db8c6772072dc24a3.webp?v=1793183705"
     },
     {
+      "sku": "48-22-8912",
+      "name": "Milwaukee Cut Level 1 Insulated Gloves",
+      "platform": "PACKOUT",
+      "msrpCad": 11.99,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/b03233ea52a44c7db8c6772072dc24a3.webp?v=1793183705"
+    },
+    {
+      "sku": "48-22-8913",
+      "name": "Milwaukee Cut Level 1 Insulated Gloves",
+      "platform": "PACKOUT",
+      "msrpCad": 11.99,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/b03233ea52a44c7db8c6772072dc24a3.webp?v=1793183705"
+    },
+    {
+      "sku": "48-22-8914",
+      "name": "Milwaukee Cut Level 1 Insulated Gloves",
+      "platform": "PACKOUT",
+      "msrpCad": 11.99,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/b03233ea52a44c7db8c6772072dc24a3.webp?v=1793183705"
+    },
+    {
+      "sku": "48-22-8921",
+      "name": "Milwaukee, Cut Level 3 Insulated Winter Work Gloves",
+      "platform": "PACKOUT",
+      "msrpCad": 15.99,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/hxslayol0igjfok3c9vy.jpg?v=1739558742"
+    },
+    {
       "sku": "48-22-8922",
+      "name": "Milwaukee, Cut Level 3 Insulated Winter Work Gloves",
+      "platform": "PACKOUT",
+      "msrpCad": 15.99,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/hxslayol0igjfok3c9vy.jpg?v=1739558742"
+    },
+    {
+      "sku": "48-22-8923",
       "name": "Milwaukee, Cut Level 3 Insulated Winter Work Gloves",
       "platform": "PACKOUT",
       "msrpCad": 15.99,
@@ -11218,6 +11232,34 @@
     },
     {
       "sku": "48-22-8945",
+      "name": "Milwaukee Cut Level 4 Nitrile Dipped Gloves",
+      "platform": "PACKOUT",
+      "msrpCad": 14.99,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/48-22-8947_Primary_20Image.jpg?v=1784767822"
+    },
+    {
+      "sku": "48-22-8946",
+      "name": "Milwaukee Cut Level 4 Nitrile Dipped Gloves",
+      "platform": "PACKOUT",
+      "msrpCad": 14.99,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/48-22-8947_Primary_20Image.jpg?v=1784767822"
+    },
+    {
+      "sku": "48-22-8947",
+      "name": "Milwaukee Cut Level 4 Nitrile Dipped Gloves",
+      "platform": "PACKOUT",
+      "msrpCad": 14.99,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/48-22-8947_Primary_20Image.jpg?v=1784767822"
+    },
+    {
+      "sku": "48-22-8948",
+      "name": "Milwaukee Cut Level 4 Nitrile Dipped Gloves",
+      "platform": "PACKOUT",
+      "msrpCad": 14.99,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/48-22-8947_Primary_20Image.jpg?v=1784767822"
+    },
+    {
+      "sku": "48-22-8949",
       "name": "Milwaukee Cut Level 4 Nitrile Dipped Gloves",
       "platform": "PACKOUT",
       "msrpCad": 14.99,
@@ -11248,42 +11290,42 @@
       "sku": "48-22-9004",
       "name": "Milwaukee 48-22-9004 - 1/4 in. Drive 50 pc. Ratchet & Socket Set - SAE & Metric",
       "platform": "PACKOUT",
-      "msrpCad": 139.0,
+      "msrpCad": 135.5,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9004-beauty-1.jpg?v=1793001401"
     },
     {
       "sku": "48-22-9005",
       "name": "Milwaukee 48-22-9005 - 1/4\" Drive 9\" Ratchet",
       "platform": "PACKOUT",
-      "msrpCad": 64.49,
+      "msrpCad": 58.74,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9005-beauty-1.jpg?v=1792971755"
     },
     {
       "sku": "48-22-9007",
       "name": "Milwaukee 48-22-9007 - 1/4\" Drive 6\" Flex Head Ratchet",
       "platform": "PACKOUT",
-      "msrpCad": 67.99,
+      "msrpCad": 63.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9007-beauty-1.jpg?v=1792964277"
     },
     {
       "sku": "48-22-9008",
       "name": "Milwaukee 48-22-9008 - 3/8 in. Drive 56 pc. Ratchet & Socket Set - SAE & Metric",
       "platform": "PACKOUT",
-      "msrpCad": 199.0,
+      "msrpCad": 197.0,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9008-beauty-1.jpg?v=1793001323"
     },
     {
       "sku": "48-22-9009",
       "name": "Milwaukee 48-22-9009 - 1/4\" Drive 9\" Flex Head Ratchet",
       "platform": "PACKOUT",
-      "msrpCad": 78.99,
+      "msrpCad": 74.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9009-beauty-1.jpg?v=1792958441"
     },
     {
       "sku": "48-22-9010",
       "name": "Milwaukee 48-22-9010 47pc 1/2\" Drive Metric & SAE Ratchet and Socket Set",
       "platform": "PACKOUT",
-      "msrpCad": 349.0,
+      "msrpCad": 339.5,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9010-beauty-1.jpg?v=1793023596"
     },
     {
@@ -11360,7 +11402,7 @@
       "sku": "48-22-9030",
       "name": "Milwaukee 48-22-9030 9\" Finish Nail Puller",
       "platform": "PACKOUT",
-      "msrpCad": 19.15,
+      "msrpCad": 19.07,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9030-beauty-1.jpg?v=1793014379"
     },
     {
@@ -11395,7 +11437,7 @@
       "sku": "48-22-9034A",
       "name": "Milwaukee 12\" Flat Pry Bar + 9\" Nail Puller Combo - 48-22-9034A",
       "platform": "PACKOUT",
-      "msrpCad": 35.99,
+      "msrpCad": 32.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/Milwaukee-12_-Flat-Pry-Bar-_-9_-Nail-Puller-Combo-48-22-9034A-MILWAUKEE-45133917.jpg?v=1773763949"
     },
     {
@@ -11416,7 +11458,7 @@
       "sku": "48-22-9037",
       "name": "Milwaukee 48-22-9037 - 3/8\" Drive 12\" Ratchet",
       "platform": "PACKOUT",
-      "msrpCad": 81.49,
+      "msrpCad": 73.74,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9037-beauty-1.jpg?v=1792864672"
     },
     {
@@ -11430,7 +11472,7 @@
       "sku": "48-22-9039",
       "name": "Milwaukee 48-22-9039 - 3/8\" Drive 9\" Flex Head Ratchet",
       "platform": "PACKOUT",
-      "msrpCad": 94.99,
+      "msrpCad": 89.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9039-beauty-1.jpg?v=1792964188"
     },
     {
@@ -11444,7 +11486,7 @@
       "sku": "48-22-9041",
       "name": "Milwaukee 48-22-9041 - 3/8\" Drive 12\" Flex Head Ratchet",
       "platform": "PACKOUT",
-      "msrpCad": 109.99,
+      "msrpCad": 104.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9041-beauty-1.jpg?v=1792964854"
     },
     {
@@ -11472,21 +11514,21 @@
       "sku": "48-22-9050",
       "name": "Milwaukee 48-22-9050 - 1/2\" Drive 18\" Ratchet",
       "platform": "PACKOUT",
-      "msrpCad": 114.49,
+      "msrpCad": 107.24,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9050-beauty-1.jpg?v=1792965065"
     },
     {
       "sku": "48-22-9051",
       "name": "Milwaukee 48-22-9051 - 1/2\" Drive 11\" Flex Head Ratchet",
       "platform": "PACKOUT",
-      "msrpCad": 123.99,
+      "msrpCad": 121.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9051-beauty-1.jpg?v=1792971865"
     },
     {
       "sku": "48-22-9052",
       "name": "Milwaukee 48-22-9052 - 1/2\" Drive 18\" Flex Head Ratchet",
       "platform": "PACKOUT",
-      "msrpCad": 138.99,
+      "msrpCad": 131.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9052-beauty-1.jpg?v=1792964452"
     },
     {
@@ -11528,14 +11570,14 @@
       "sku": "48-22-9065",
       "name": "MILWAUKEE 48-22-9065 - 5lb Splitting Wedge",
       "platform": "PACKOUT",
-      "msrpCad": 34.99,
+      "msrpCad": 34.74,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9065-beauty-1.jpg?v=1792877748"
     },
     {
       "sku": "48-22-9070",
       "name": "MILWAUKEE 48-22-9070 - 18\" Wrecking Bar",
       "platform": "PACKOUT",
-      "msrpCad": 37.99,
+      "msrpCad": 37.49,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9070-beauty-1.jpg?v=1792985548"
     },
     {
@@ -11577,42 +11619,42 @@
       "sku": "48-22-9150",
       "name": "Milwaukee 48-22-9150 - 28oz Dead Blow Hammer",
       "platform": "PACKOUT",
-      "msrpCad": 44.99,
+      "msrpCad": 43.71,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9150-beauty-1.jpg?v=1792836581"
     },
     {
       "sku": "48-22-9151",
       "name": "Milwaukee 48-22-9151 - 48oz Dead Blow Hammer",
       "platform": "PACKOUT",
-      "msrpCad": 56.99,
+      "msrpCad": 56.39,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/Milwaukee-48-22-9151-48oz-Dead-Blow-Hammer-MILWAUKEE-45304734.jpg?v=1773764004"
     },
     {
       "sku": "48-22-9200",
       "name": "Milwaukee 48-22-9200 1/4\" Drive Click Torque Wrench (40-200 in-lbs)",
       "platform": "PACKOUT",
-      "msrpCad": 329.0,
+      "msrpCad": 319.0,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/48-22-9200_102.jpg?v=1773764070"
     },
     {
       "sku": "48-22-9201",
       "name": "Milwaukee 48-22-9201 3/8\" Drive Click Torque Wrench (50-250 in-lbs)",
       "platform": "PACKOUT",
-      "msrpCad": 419.0,
+      "msrpCad": 374.0,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/48-22-9201_102.jpg?v=1773255365"
     },
     {
       "sku": "48-22-9202",
       "name": "Milwaukee 48-22-9202 3/8\" Drive Click Torque Wrench (20-100 ft·lbf)",
       "platform": "PACKOUT",
-      "msrpCad": 389.0,
+      "msrpCad": 379.0,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/48-22-9202_102.jpg?v=1773764073"
     },
     {
       "sku": "48-22-9203",
       "name": "Milwaukee 48-22-9203 1/2\" Drive Click Torque Wrench (50-250 ft-lbs)",
       "platform": "PACKOUT",
-      "msrpCad": 419.0,
+      "msrpCad": 409.0,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/48-22-9203_102.jpg?v=1773764070"
     },
     {
@@ -11647,7 +11689,7 @@
       "sku": "48-22-9215",
       "name": "Milwaukee 48-22-9215 - 4pc Hook & Pick Set",
       "platform": "PACKOUT",
-      "msrpCad": 23.99,
+      "msrpCad": 23.32,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9215-beauty-1.jpg?v=1793006133"
     },
     {
@@ -11724,35 +11766,35 @@
       "sku": "48-22-9311",
       "name": "Milwaukee 48-22-9311 - 2lb Fiberglass Drilling Hammer",
       "platform": "PACKOUT",
-      "msrpCad": 25.49,
+      "msrpCad": 25.23,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9311-beauty-1.jpg?v=1792849532"
     },
     {
       "sku": "48-22-9312",
       "name": "Milwaukee 48-22-9312 - 2.5lb Fiberglass Engineer Hammer",
       "platform": "PACKOUT",
-      "msrpCad": 28.49,
+      "msrpCad": 28.23,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9312-beauty-1.jpg?v=1792972642"
     },
     {
       "sku": "48-22-9313",
       "name": "Milwaukee 48-22-9313 - 2.5lb Fiberglass Cross Peen Hammer",
       "platform": "PACKOUT",
-      "msrpCad": 28.49,
+      "msrpCad": 28.23,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9313-beauty-1.jpg?v=1792972635"
     },
     {
       "sku": "48-22-9314",
       "name": "Milwaukee 48-22-9314 - 4lb Fiberglass Engineer Hammer",
       "platform": "PACKOUT",
-      "msrpCad": 35.49,
+      "msrpCad": 35.23,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/Milwaukee-48-22-9314-4lb-Fiberglass-Engineer-Hammer-MILWAUKEE-45424352.jpg?v=1773764062"
     },
     {
       "sku": "48-22-9315",
       "name": "Milwaukee 48-22-9315 - 4lb Fiberglass Cross Peen Hammer",
       "platform": "PACKOUT",
-      "msrpCad": 37.49,
+      "msrpCad": 37.23,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9315-beauty-1.jpg?v=1792972628"
     },
     {
@@ -11794,21 +11836,21 @@
       "sku": "48-22-9340",
       "name": "Milwaukee 48-22-9340 - 4pc 1/4” Drive Extension Set",
       "platform": "PACKOUT",
-      "msrpCad": 46.99,
+      "msrpCad": 45.49,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9340-beauty-1.jpg?v=1793014940"
     },
     {
       "sku": "48-22-9341",
       "name": "Milwaukee 48-22-9341 - 4pc 3/8” Drive Extension Set",
       "platform": "PACKOUT",
-      "msrpCad": 52.99,
+      "msrpCad": 50.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9341-beauty-1.jpg?v=1793014961"
     },
     {
       "sku": "48-22-9342",
       "name": "Milwaukee 48-22-9342 - 4pc 1/2” Drive Extension Set",
       "platform": "PACKOUT",
-      "msrpCad": 79.99,
+      "msrpCad": 76.49,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9342-beauty-1.jpg?v=1793014950"
     },
     {
@@ -11920,7 +11962,7 @@
       "sku": "48-22-9403",
       "name": "Milwaukee 48-22-9403 - 10pc 3/8 in. SAE Sockets with FOUR FLAT™ Sides",
       "platform": "PACKOUT",
-      "msrpCad": 49.99,
+      "msrpCad": 48.24,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9403-beauty-1.jpg?v=1792971921"
     },
     {
@@ -11941,7 +11983,7 @@
       "sku": "48-22-9406",
       "name": "Milwaukee 48-22-9406 - 7pc Ratcheting Combination Wrench Set - SAE",
       "platform": "PACKOUT",
-      "msrpCad": 149.0,
+      "msrpCad": 141.25,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9406-beauty-1.jpg?v=1793005866"
     },
     {
@@ -11955,7 +11997,7 @@
       "sku": "48-22-9408",
       "name": "Milwaukee 48-22-9408 - 3/8 in. Drive 28 pc. Ratchet & Socket Set- SAE",
       "platform": "PACKOUT",
-      "msrpCad": 115.0,
+      "msrpCad": 107.5,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9408-beauty-1.jpg?v=1793014801"
     },
     {
@@ -11990,7 +12032,7 @@
       "sku": "48-22-9416",
       "name": "Milwaukee 48-22-9416 15pc Ratcheting Combination Wrench Set - SAE",
       "platform": "PACKOUT",
-      "msrpCad": 279.0,
+      "msrpCad": 264.0,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9416-beauty-1.jpg?v=1793023618"
     },
     {
@@ -12102,7 +12144,7 @@
       "sku": "48-22-9503",
       "name": "Milwaukee 48-22-9503 - 10pc 3/8 in. Metric Sockets with FOUR FLAT™ Sides",
       "platform": "PACKOUT",
-      "msrpCad": 49.99,
+      "msrpCad": 48.24,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9503-beauty-1.jpg?v=1792864586"
     },
     {
@@ -12137,7 +12179,7 @@
       "sku": "48-22-9508",
       "name": "Milwaukee 48-22-9508 - 3/8 in. Drive 32 pc. Ratchet & Socket Set - Metric",
       "platform": "PACKOUT",
-      "msrpCad": 115.0,
+      "msrpCad": 107.5,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9508-beauty-1.jpg?v=1793005992"
     },
     {
@@ -12172,7 +12214,7 @@
       "sku": "48-22-9516",
       "name": "Milwaukee 48-22-9516 15pc Ratcheting Combination Wrench Set - Metric",
       "platform": "PACKOUT",
-      "msrpCad": 279.0,
+      "msrpCad": 269.0,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9516-beauty-1.jpg?v=1793023649"
     },
     {
@@ -12214,14 +12256,14 @@
       "sku": "48-22-9534",
       "name": "Milwaukee 48-22-9534 11-Piece 1/4\" and 3/8\" Drive Long TORX Bit Socket Set",
       "platform": "PACKOUT",
-      "msrpCad": 185.0,
+      "msrpCad": 184.94,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/48-22-9534_101.jpg?v=1773764060"
     },
     {
       "sku": "48-22-9535",
       "name": "Milwaukee 48-22-9535 13-Piece 1/4\" & 3/8\" Drive Tamper Proof TORX® Bit Socket Set",
       "platform": "PACKOUT",
-      "msrpCad": 155.0,
+      "msrpCad": 152.5,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/48-22-9535_101.jpg?v=1772630049"
     },
     {
@@ -12235,7 +12277,7 @@
       "sku": "48-22-9540",
       "name": "Milwaukee 48-22-9540 - 10pc 1/4\" Drive Hex Bit Socket Set - SAE",
       "platform": "PACKOUT",
-      "msrpCad": 81.49,
+      "msrpCad": 80.74,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9540-beauty-1.jpg?v=1793006029"
     },
     {
@@ -12249,7 +12291,7 @@
       "sku": "48-22-9542",
       "name": "Milwaukee 48-22-9542 - 8pc 3/8\" Drive Hex Bit Socket Set - SAE",
       "platform": "PACKOUT",
-      "msrpCad": 94.99,
+      "msrpCad": 87.49,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-22-9542-beauty-1.jpg?v=1793005982"
     },
     {
@@ -12291,14 +12333,14 @@
       "sku": "48-22-9548",
       "name": "Milwaukee 48-22-9548 7pc 3/8\" Drive Long Ball End Hex Bit Socket Set - Metric",
       "platform": "PACKOUT",
-      "msrpCad": 145.0,
+      "msrpCad": 140.0,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/48-22-9548_101.jpg?v=1772630046"
     },
     {
       "sku": "48-22-9549",
       "name": "Milwaukee 48-22-9549 8-Piece 3/8\" Drive SAE Long Ball End Hex Bit Socket Set",
       "platform": "PACKOUT",
-      "msrpCad": 154.0,
+      "msrpCad": 149.5,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/48-22-9549_101.jpg?v=1772630044"
     },
     {
