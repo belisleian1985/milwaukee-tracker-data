@@ -107,8 +107,8 @@ def fetch_retailer_products(retailer_name: str, base_url: str, max_pages: int = 
                     continue
 
                 # Exclut les consommables (lames, mèches, etc.) sauf batteries, chargeurs, PACKOUT
-                if sku.startswith(("48-", "49-")) and not sku.startswith(KEEP_ACCESSORY_PREFIXES):
-                    continue
+                #if sku.startswith(("48-", "49-")) and not sku.startswith(KEEP_ACCESSORY_PREFIXES):
+                 #   continue
 
                 # Cohérence Kit vs Outil seul
                 full_title_lower = f"{title} {v_title}".lower()
