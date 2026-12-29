@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-28T17:21:30.932842+00:00",
-  "totalTools": 3713,
+  "lastUpdated": "2026-12-29T04:30:58.064353+00:00",
+  "totalTools": 3718,
   "tools": [
     {
       "sku": "0820-20",
@@ -1684,10 +1684,10 @@
     },
     {
       "sku": "49-16-2562",
-      "name": "Milwaukee 49-16-2562 - M12 FUEL™ Stubby Impact Wrench Protective Boot",
+      "name": "Milwaukee 49-16-2562,M12 FUEL™ Stubby Impact Wrench Protective Boot",
       "platform": "M12",
       "msrpCad": 38.0,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-49-16-2562-beauty-1.jpg?v=1792849307"
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/49-16-2562_101.jpg?v=1777227208"
     },
     {
       "sku": "49-16-2564",
@@ -3951,6 +3951,20 @@
       "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/3602-22CT_101_3ce432b2-6f7b-46ec-abad-af26330e1f0c.jpg?v=1784754351"
     },
     {
+      "sku": "3646-20",
+      "name": "Milwaukee 3646-20 M18 FUEL Grease Gun (Tool Only)",
+      "platform": "M18",
+      "msrpCad": 598.0,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-3646-20.jpg?v=1798479632"
+    },
+    {
+      "sku": "3646-21",
+      "name": "Milwaukee 3646-21 M18 FUEL Grease Gun Kit",
+      "platform": "M18",
+      "msrpCad": 828.0,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-3646-21.jpg?v=1798479645"
+    },
+    {
       "sku": "3650-21CT",
       "name": "Milwaukee 3650-21CT M18 18V Brushless Cordless 1/4\" Hex Impact Driver Kit",
       "platform": "M18",
@@ -4159,6 +4173,13 @@
       "platform": "M18",
       "msrpCad": 448.0,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-48-11-1813-beauty-1.jpg?v=1792820020"
+    },
+    {
+      "sku": "48-11-1819",
+      "name": "Milwaukee 48-11-1819 M18 REDLITHIUM FORGE HD15 15.0Ah Battery Pack",
+      "platform": "M18",
+      "msrpCad": 548.0,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-48-11-1819.jpg?v=1798479619"
     },
     {
       "sku": "48-11-1820",
@@ -4950,6 +4971,13 @@
       "platform": "M18",
       "msrpCad": 44.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-49-16-2967-beauty-1.jpg?v=1792993570"
+    },
+    {
+      "sku": "49-16-2969",
+      "name": "Milwaukee 49-16-2969 M18 FUEL 3/4\" Extended Anvil Impact Wrench Protective Boot",
+      "platform": "M18",
+      "msrpCad": 68.0,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-49-16-2969.jpg?v=1798479576"
     },
     {
       "sku": "49-16-3771",
@@ -15520,6 +15548,13 @@
       "platform": "Outils & Équipement",
       "msrpCad": 24.99,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-49-16-2891-beauty-1.jpg?v=1793023304"
+    },
+    {
+      "sku": "49-16-2948",
+      "name": "Milwaukee 49-16-2948 Replacement Bump Cap for Easy Load Trimmer Head",
+      "platform": "Outils & Équipement",
+      "msrpCad": 28.0,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-49-16-2948.jpg?v=1798479587"
     },
     {
       "sku": "49-16-3574",
