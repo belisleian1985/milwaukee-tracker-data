@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-31T03:14:42.369270+00:00",
-  "totalTools": 3718,
+  "lastUpdated": "2026-12-31T14:58:40.127747+00:00",
+  "totalTools": 3719,
   "tools": [
     {
       "sku": "0820-20",
@@ -662,10 +662,10 @@
     },
     {
       "sku": "2535-20",
-      "name": "MILWAUKEE 2535-20 M12 FUEL 3\" Random Orbital Detail Sander (Tool Only)",
+      "name": "Milwaukee 2535-20, M12 FUEL™ 3\" Random Orbital Detail Sander",
       "platform": "M12",
       "msrpCad": 248.0,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-2535-20-beauty-1.jpg?v=1792836271"
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/2535-20_102.jpg?v=1784751479"
     },
     {
       "sku": "2540-20",
@@ -1040,10 +1040,10 @@
     },
     {
       "sku": "3059-20",
-      "name": "Milwaukee 3059-20, M12 FUEL™ 3/8\" Extended Reach Ratchet",
+      "name": "MILWAUKEE 3059-20 - M12 FUEL 3/8\" Extended Reach Ratchet (Tool Only)",
       "platform": "M12",
       "msrpCad": 398.0,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/3059-21_104.jpg?v=1784753944"
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01_bb204282-ee6f-42b7-868f-41d672d58080.jpg?v=1798723326"
     },
     {
       "sku": "3059-21",
@@ -2251,10 +2251,10 @@
     },
     {
       "sku": "2668-20",
-      "name": "Milwaukee 2668-20, M18 2-Speed 3/8\" Right Angle Impact Wrench (Tool Only)",
+      "name": "Milwaukee 2668-20 - M18™ 2-Speed 3/8 in. Right Angle Impact Wrench",
       "platform": "M18",
       "msrpCad": 228.0,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/2668-20_1.jpg?v=1784751850"
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/wlt-2668-20-00.jpg?v=1798723785"
     },
     {
       "sku": "2672-21",
@@ -3091,10 +3091,10 @@
     },
     {
       "sku": "2864-22R",
-      "name": "Milwaukee 2864-22R - M18 FUEL™ w/ONE-KEY™ High Torque Impact Wrench 3/4\" Friction Ring Kit",
+      "name": "Milwaukee 2864-22R, M18 FUEL 3/4\" High Torque Impact Wrench Friction Ring Kit w/ONE-KEY",
       "platform": "M18",
       "msrpCad": 798.0,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-2864-22r-kit-1.jpg?v=1792820879"
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/2864-22R_Primary_101_87a3a208-d406-4696-95fe-d821fa8d934e.jpg?v=1784752682"
     },
     {
       "sku": "2865-20",
@@ -12072,10 +12072,10 @@
     },
     {
       "sku": "48-41-0740",
-      "name": "Milwaukee 48-41-0740 - 7-1/4\" 24T Thick Kerf Framing Circular Saw Blades Bulk 10",
+      "name": "Milwaukee 48-41-0740, 7-1/4\" 24T Thick Kerf Framing Circular Saw Blades",
       "platform": "Outils & Équipement",
       "msrpCad": 14.99,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/48-40-0740_101.png?v=1795463727"
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/48-40-0740_101_eca27ee5-0ac5-4005-8b55-e9493e2f2343.jpg?v=1784762036"
     },
     {
       "sku": "48-41-0750",
@@ -19946,6 +19946,13 @@
       "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/5446-21_1.jpg?v=1784767132"
     },
     {
+      "sku": "5517-21",
+      "name": "MILWAUKEE 5517-21 - 1-9/16\" SDS Max Rotary Hammer Kit",
+      "platform": "Outils & Équipement",
+      "msrpCad": 728.0,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01_57a6beb1-99c1-4f0a-ae4b-02151f6e4f3e.jpg?v=1798723463"
+    },
+    {
       "sku": "6088-30",
       "name": "Milwaukee 6088-30, 7-9 In Lock On Grinder",
       "platform": "Outils & Équipement",
@@ -20010,10 +20017,10 @@
     },
     {
       "sku": "0818-20",
-      "name": "MILWAUKEE M18™ Brushless Fan w/ PACKOUT™ Compatibility 0818-20",
+      "name": "Milwaukee 0818-20, M18™ Brushless PACKOUT™ Fan",
       "platform": "PACKOUT",
       "msrpCad": 188.0,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01-milwaukee-0818-20-beauty-1.jpg?v=1792805820"
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/0818-20_101.jpg?v=1784750397"
     },
     {
       "sku": "0888-20",
@@ -23972,10 +23979,10 @@
     },
     {
       "sku": "48-22-8433",
-      "name": "Milwaukee 48-22-8433, PACKOUT™ Tilt Bin Organizer",
+      "name": "MILWAUKEE 48-22-8433 - PACKOUT Tilt Bin Organizer",
       "platform": "PACKOUT",
       "msrpCad": 158.0,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/48-22-8433_101.jpg?v=1784759677"
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01_eb533311-337e-47a6-96d7-ec1e50dcf104.jpg?v=1798723267"
     },
     {
       "sku": "48-22-8434",
@@ -25288,10 +25295,10 @@
     },
     {
       "sku": "48-22-9485",
-      "name": "Milwaukee 48-22-9485, 30pc Metric & SAE Combination Wrench Set with PACKOUT™ Organizer",
+      "name": "MILWAUKEE 48-22-9485 - 30pc Metric & SAE Combination Wrench Set in PACKOUT",
       "platform": "PACKOUT",
       "msrpCad": 468.0,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0649/0944/3210/files/48-22-9485_106.jpg?v=1784760640"
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0057/0333/6025/files/01_f16dd047-369b-4bac-93e2-e4fea6f2d22b.jpg?v=1798723238"
     },
     {
       "sku": "48-22-9486",
